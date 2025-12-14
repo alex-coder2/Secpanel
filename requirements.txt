@@ -1,0 +1,11 @@
+figlet
+nmap
+net-tools
+dnsutils
+curl
+jq
+termux-api
+traceroute
+openssl
+python
+whois
